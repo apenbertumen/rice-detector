@@ -1,1 +1,1 @@
-# rice-detector
+# riceDetector
